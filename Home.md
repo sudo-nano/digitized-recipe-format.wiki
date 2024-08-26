@@ -11,6 +11,9 @@ The primary feature of this standard is encoding recipes and their ingredients. 
 
 A secondary feature (currently in the planning stage) is encoding the aspects of a person relevant to kitchen logistical planning: Their diet incompatibilities and approximate food intake. This will allow logistical programs to decide whether a certain recipe or set of recipes can satisfy a given group of people's needs. 
 
+### Things we might do
+- At present, use of multiple currency formats is not supported. We may support this in the future if there is demand for it.
+
 ### Things we will not be doing 
 - Recipes in this format are not meant to hold instructions, only ingredient quantities. 
 
