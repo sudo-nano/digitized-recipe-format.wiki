@@ -12,7 +12,7 @@ TODO: Create and link detailed specification explanations
 
 ## Project Scope
 ### Things we will be doing
-A secondary feature (currently in the planning stage) is encoding the aspects of a person relevant to kitchen logistical planning: Their diet incompatibilities and approximate food intake. This will allow logistical programs to decide whether a certain recipe or set of recipes can satisfy a given group of people's needs. 
+A secondary feature (currently in the planning stage) is encoding people's diet incompatibilities and approximate food intake. This will allow logistical programs to decide whether a certain recipe or set of recipes can satisfy a given group of people's needs. 
 
 We will eventually specify type checking and formatting standards that programs parsing this format should adhere to. This will include checking that the date is an ISO 8601 calendar date, checking that numerical fields contain only numbers, and that text fields do not contain unprintable characters. 
 
