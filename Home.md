@@ -1,8 +1,6 @@
 Welcome to the digitized-recipe-format wiki!
 
-The digitized recipe format is a TOML-based open standard for encoding recipes, their ingredients, and more. The format is intended for use by logistical calculation programs. 
-
-The primary purposes of this standard are encoding recipes as a machine readable list of ingredients, and encoding ingredients with a set of properties, both to allow convenient calculation of supply logistics.
+The digitized recipe format is a TOML-based open standard for encoding recipes, their ingredients, and more in a machine-readable format.
 
 Recipes are a list of ingredients and their quantities. Optionally, they can have a related markdown document with human readable preparation instructions. 
 
